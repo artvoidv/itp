@@ -25,6 +25,9 @@ header h1 {
 	padding: 10px;
 	background-color: #ffffea;
 	border: 2px solid #99994c;
+	box-shadow: -10px 0px 0px #000099,
+	0px 10px 0px #000099,
+	-10px 10px 0px #000099;
 	color: #000;
 }
 .news > div h2 {
