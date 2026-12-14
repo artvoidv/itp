@@ -1,0 +1,47 @@
+:root {
+	--bg0: #FFFFFF;
+	--bg1: #ffffea;
+	--fg0: #000000;
+	--ac0: #99994c;
+	--ac1: #000099;
+	--bm : 40px;
+	--sm : 10px;
+}
+
+body {
+	font-size: 22px;
+	background-color: var(--bg0);
+	color: var(--fg0);
+}
+
+.c {
+	margin: 0px auto;
+	width: 500px;
+}
+.c > div {
+	padding: var(--sm);
+	margin: var(--sm) var(--sm) calc(var(--sm)) calc(var(--sm)*2);
+	background-color: var(--bg1);
+	height: auto;
+	border: 2px solid var(--ac0);
+	box-shadow: calc(-1*var(--sm)) 0px 0px var(--ac1),
+	0px var(--sm) 0px var(--ac1),
+	calc(-1*var(--sm)) var(--sm) 0px var(--ac1);
+}
+.c > div h2:first-child {
+	margin-top: 0px;
+}
+.c > div p:last-child  {
+	margin-bottom: 0px;
+}
+.c > div h2 {
+	margin: 10px 0px;
+}
+.c > div p {
+	margin: 10px 0px;
+}
+.c > div hr {
+	color: var(--ac0);
+	background-color: var(--ac0);
+	height: 2px;
+}

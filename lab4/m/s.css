@@ -1,0 +1,99 @@
+:root {
+	--bg0: #FFFFFF;
+	--bg1: #ffffea;
+	--fg0: #000000;
+	--ac0: #99994c;
+	--ac1: #000099;
+	--ac2: #8888cc;
+	--bm : 40px;
+	--sm : 10px;
+}
+
+body {
+	font-size: 22px;
+	background-color: var(--bg0);
+	color: var(--fg0);
+}
+
+a {
+	color: var(--fg0);
+}
+a:visited {
+	color: inherit;
+}
+
+.h > ol {
+	background-color: var(--bg1);
+	border: 2px solid var(--ac0);
+	margin: 0px 0px var(--sm) var(--sm);
+	padding: var(--sm);
+	display: flex;
+	flex-direction: row;
+	box-shadow: calc(-1*var(--sm)) 0px 0px var(--ac1),
+	0px var(--sm) 0px var(--ac1),
+	calc(-1*var(--sm)) var(--sm) 0px var(--ac1);
+}
+.h > ol li:first-child {
+	font-weight: 900;
+}
+.h > ol li {
+	margin-left:  var(--sm);
+	margin-right: var(--sm);
+}
+.h > ol li:first-child {
+	margin-left: 0px;
+}
+.h > ol li:last-child {
+	margin-right: 0px;
+}
+
+.c {
+	display: grid;
+	grid-template-columns: .25fr auto .25fr;
+}
+.c > div {
+	grid-column: 2/2;
+	padding: var(--sm);
+	margin: var(--sm) var(--sm) var(--sm) calc(var(--sm)*2);
+	background-color: var(--bg1);
+	height: auto;
+	border: 2px solid var(--ac0);
+	box-shadow: calc(-1*var(--sm)) 0px 0px var(--ac1),
+	0px var(--sm) 0px var(--ac1),
+	calc(-1*var(--sm)) var(--sm) 0px var(--ac1);
+}
+.c > div:last-child {
+	margin-bottom: calc(var(--sm)*2); /* TODO: remove upon adding footer */
+}
+.c > div h2:first-child {
+	margin-top: 0px;
+}
+.c > div p:last-child  {
+	margin-bottom: 0px;
+}
+.c > div h2 {
+	margin: 10px 0px;
+}
+.c > div p {
+	margin: 10px 0px;
+}
+.c > div hr {
+	color: var(--ac0);
+	background-color: var(--ac0);
+	height: 2px;
+}
+.c > div > ol {
+	margin: var(--sm);
+}
+.c > div > ol > li:first-child > p:first-child { 
+	margin-top: 0px;
+}
+.c > div > ol > li > p {
+	background-color: var(--ac2);
+}
+
+/* dont touch 
+.c > div ol li > ol li:first-child {
+	background-color: red !important;
+}
+*/

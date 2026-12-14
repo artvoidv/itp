@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<style>
+	* {
+		box-sizing: border-box;
+	}
+	body {
+		margin : 0px;
+		padding: 0px;
+		border : 0px;
+	}
+</style>
+<html>
+	<head>
+		<meta charset="UTF8">
+		<link rel="stylesheet" href="s.css">
+	</head>
+	<body>
+		<div class="h">
+			<ol style="list-style:none;">
+				<li>Страница конференции</li>
+				<li><a href="tel:+000000000">Номер телефона</a></li>
+				<li><a href="#sched">Расписание</a></li>
+				<li><a href="#speakers">Спикеры</a></li>
+				<li><a href="#partners">Партнёры</a></li>
+			</ol>
+		</div>
+		<div class="c">
+			<div>
+				<h2 id="sched"><a href="#shed">#</a> Расписание</h2>
+				<ol>
+					<li><p>День %02d.%2d</p>
+						<ol>
+							<li><p>Встреча: %2d:%02d</p></li>
+							<li><p>Встреча: %2d:%02d</p></li>
+						</ol>
+					</li>
+					<li><p>День %02d.%2d</p>
+						<ol>
+							<li><p>Встреча: %2d:%02d</p></li>
+							<li><p>Встреча: %2d:%02d</p></li>
+							<li><p>Встреча: %2d:%02d</p></li>
+						</ol>
+					</li>
+					<li><p>День %02d.%2d</p>
+						<ol>
+							<li><p>Встреча: %2d:%02d</p></li>
+						</ol>
+					</li>
+				</ol>
+				<hr>
+				<p>Начало: %02d.%02d %2d:%02d<br>Конец: %02d.%02d %2d:%02d</p>
+			</div>
+			<div>
+				<h2 id="speakers"><a href="#speakers">#</a> Спикеры</h2>
+				<ol>
+					<li><p>Спикер %s</p></li>
+					<li><p>Спикер %s</p></li>
+					<li><p>Спикер %s</p></li>
+					<li><p>Спикер %s</p></li>
+					<li><p>Спикер %s</p></li>
+					<li><p>Спикер %s</p></li>
+				</ol>
+				<hr>
+				<p>Всего спикеров: %d</p>
+			</div>
+			<div>
+				<h2 id="partners"><a href="#partners">#</a> Партнёры</h2>
+				<ol>
+					<li><p>Партнёр %s</p></li>
+					<li><p>Партнёр %s</p></li>
+					<li><p>Партнёр %s</p></li>
+					<li><p>Партнёр %s</p></li>
+				</ol>
+			</div>
+		</div>
+	</body>
+</html>

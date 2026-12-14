@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<style>
+	* {
+		box-sizing: border-box;
+	}
+	body {
+		margin : 0px;
+		padding: 0px;
+		border : 0px;
+	}
+</style>
+<html>
+	<head>
+		<meta charset="UTF8">
+		<link rel="stylesheet" href="s.css">
+	</head>
+	<body>
+		<div class="h">
+			<ol style="list-style:none;">
+				<li>Каталог API-методов</li>
+				<li><a href="#download">Попробовать</a></li>
+				<li><a href="#methods">Методы</a></li>
+			</ol>
+		</div>
+		<div class="c">
+			<div class="d">
+				<h2>On *nix systems:</h2>
+				<div class="code">
+					<p>curl -O https://example.com/</p>
+					<p>tar -xf archive.tar.xz</p>
+				</div>
+				<p>On other type of systems resolve this on your own</p>
+			</div>
+			<div class="m">
+				<ol style="list-style: none;">
+					<li><p>метод: %s</p><br>
+						<p>return codes: <ul><li><p>%d - %s</p></li><li><p>%d - %s</p></li><li><p>%d - %s</p></li></ul><br>
+						<p>параметры: <ul><li><p>%d - %s</p></li><li><p>%d - %s</p></li><li><p>%d - %s</p></li><li><p>%d - %s</p></li><li><p>%d - %s</p></li></ul></li>
+				</ol>
+			</div>
+		</div>
+	</body>
+</html>
